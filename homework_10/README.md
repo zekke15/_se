@@ -106,8 +106,7 @@ deno run test_jsr.ts
 JSR 公開套件引用成功！
 ```
 
-![公開套件引用測試成功](<img width="1919" height="1023" alt="image" src="https://github.com/user-attachments/assets/c35154e1-5b0b-436c-95c8-dcca26f773cb" />
-)
+![公開套件引用測試成功](<img width="1919" height="1023" alt="image" src="https://github.com/user-attachments/assets/c35154e1-5b0b-436c-95c8-dcca26f773cb" />)
 
 此結果證明已發布的套件可透過 JSR 模組識別符引用，且快速排序功能正確執行。開發階段亦完成 TypeScript 型別檢查及 Node.js 相容測試環境的 52 項單元測試。Deno 原生完整測試結果尚待另外確認，不將其列為已驗證成果。
 
