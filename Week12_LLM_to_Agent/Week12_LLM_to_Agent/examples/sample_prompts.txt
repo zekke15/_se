@@ -1,0 +1,5 @@
+計算 2+3*4
+請幫我計算 (10-2)/4
+幫我算字數：hello world from agent
+現在 UTC 時間是多少？
+你好，請介紹 Agent Loop
